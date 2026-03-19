@@ -1,0 +1,69 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Phone, Mail, MapPin } from "lucide-react";
+
+export default function Website() {
+  return (
+    <div className="min-h-screen bg-gray-50 p-6">
+      <header className="text-center mb-10">
+        <h1 className="text-4xl font-bold">Stonehedge Insurance Agency Inc.</h1>
+        <p className="text-lg text-gray-600 mt-2">Trusted Trucking Insurance Solutions Across the USA</p>
+      </header>
+
+      <section className="grid md:grid-cols-3 gap-6 mb-10">
+        <Card className="rounded-2xl shadow-md">
+          <CardContent className="p-6">
+            <h2 className="text-xl font-semibold mb-2">Primary Liability</h2>
+            <p>Protect your trucking business against third-party claims and accidents.</p>
+          </CardContent>
+        </Card>
+
+        <Card className="rounded-2xl shadow-md">
+          <CardContent className="p-6">
+            <h2 className="text-xl font-semibold mb-2">Physical Damage</h2>
+            <p>Coverage for your trucks against collision, theft, and damages.</p>
+          </CardContent>
+        </Card>
+
+        <Card className="rounded-2xl shadow-md">
+          <CardContent className="p-6">
+            <h2 className="text-xl font-semibold mb-2">Cargo Insurance</h2>
+            <p>Ensure goods transported are protected from loss or damage.</p>
+          </CardContent>
+        </Card>
+      </section>
+
+      <section className="text-center mb-10">
+        <h2 className="text-2xl font-bold mb-4">Get a Free Quote</h2>
+        <Button className="rounded-2xl px-6 py-3 text-lg">Contact Us Today</Button>
+      </section>
+
+      <section className="grid md:grid-cols-3 gap-6">
+        <Card className="rounded-2xl shadow-md">
+          <CardContent className="p-6 flex items-center gap-3">
+            <Phone />
+            <p>+1 (574) 397-4700</p>
+          </CardContent>
+        </Card>
+
+        <Card className="rounded-2xl shadow-md">
+          <CardContent className="p-6 flex items-center gap-3">
+            <Mail />
+            <p>info@stonehedgeinsurance.com</p>
+          </CardContent>
+        </Card>
+
+        <Card className="rounded-2xl shadow-md">
+          <CardContent className="p-6 flex items-center gap-3">
+            <MapPin />
+            <p>17833 Bromley Chase, South Bend, IN 46614</p>
+          </CardContent>
+        </Card>
+      </section>
+
+      <footer className="text-center mt-10 text-gray-500">
+        <p>© {new Date().getFullYear()} Stonehedge Insurance Agency Inc. All rights reserved.</p>
+      </footer>
+    </div>
+  );
+}
